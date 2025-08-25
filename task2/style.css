@@ -1,0 +1,44 @@
+.body {
+  text-align: center;
+  padding: 40px;
+
+}
+
+.cars {
+  text-align: center;
+  margin-block: 50px;
+  margin-right: 110px;
+}
+
+.car-container {
+  width: 90%;
+  margin: auto;
+}
+
+.car {
+  float: left;
+  width: 250px;
+  margin-inline: 40px;
+  margin-left: 45px;
+}
+
+span {
+  font-size: 50px;
+  color: rgb(124, 112, 42);
+}
+
+img {
+  width: 250px;
+  border-radius: 50%;
+  border: 3px solid saddlebrown;
+}
+
+p,
+h5 {
+  text-align: center;
+  font-weight: 900;
+}
+
+h5 {
+  font-size: 30px;
+}
